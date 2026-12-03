@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1796266699 source:c:\users\danilo\documents\c++\roguelike\main.cpp
+	"raylib.h"
+	<fstream>
+	<sstream>
+	<iomanip>
+	<cstdlib>
+	<cstring>
+	<cmath>
+	<ctime>
+	<string>
+	<vector>
+	<algorithm>
+	<random>
+
+1794869648 c:\users\danilo\documents\raylib\raylib\src\raylib.h
+	<stdarg.h>
+	<stdbool.h>
+
